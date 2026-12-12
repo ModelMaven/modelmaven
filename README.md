@@ -6,7 +6,7 @@
 ## 🧑‍💻 About Me
 
 - Product Analyst based in Vadodara, India  
-- Aspiring **Data Scientist / Data Engineer / ML Engineer**  
+- Aspiring **Data Scientist / Gen AI Engineer / ML Engineer**  
 - Strong background in **statistics**, **data analysis**, and **decision-making using data**  
 - I enjoy taking messy, real-world data and turning it into clear, actionable insights  
 
